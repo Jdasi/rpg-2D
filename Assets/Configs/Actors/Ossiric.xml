@@ -1,0 +1,29 @@
+<root type="dictionary">
+	<Name type="string">Ossiric</Name>
+	<Portrait type="string">PF_C_Ossiric</Portrait>
+	<Bust type="string">Bust_Ossiric</Bust>
+	<Stats type="dictionary">
+	  <MaxHP type="int32">34</MaxHP>
+	  <Speed type="int32">4</Speed>
+	  <Size type="int32">0</Size>
+	  <CritChance type="int32">8</CritChance>
+	  <DodgeChance type="int32">8</DodgeChance>
+	  <BlockChance type="int32">16</BlockChance>
+	</Stats>
+	<BattlerConfig type="string">Ossiric</BattlerConfig>
+	<BasicAttack type="string">Bash</BasicAttack>
+	<Skills type="array">
+	  <item type="dictionary">
+	    <Level type="int32">1</Level>
+        <Name type="string">Rebuke</Name>
+	  </item>
+	  <item type="dictionary">
+	    <Level type="int32">1</Level>
+        <Name type="string">GuardBreak</Name>
+	  </item>
+	  <item type="dictionary">
+	    <Level type="int32">1</Level>
+        <Name type="string">Rally</Name>
+	  </item>
+	</Skills>
+</root>

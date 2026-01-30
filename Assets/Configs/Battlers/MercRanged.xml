@@ -1,0 +1,10 @@
+<root type="dictionary">
+	<Texture type="string">MercRanged</Texture>
+	<SpriteX type="int32">128</SpriteX>
+	<SpriteY type="int32">128</SpriteY>
+	<FudgeX type="float">0</FudgeX>
+	<FudgeY type="float">34</FudgeY>
+	<HealthFudgeX type="float">0</HealthFudgeX>
+	<HealthFudgeY type="float">75</HealthFudgeY>
+	<AnimationSet type="string">MercRanged</AnimationSet>
+</root>

@@ -1,0 +1,20 @@
+<Effect>
+    <Textures>
+        <Texture>Diffuse</Texture>
+    </Textures>
+    <Passes>
+        <Pass>
+            <BlendState>
+                <Enabled>true</Enabled>
+                <SourceBlend>SourceAlpha</SourceBlend>
+                <DestinationBlend>InverseSourceAlpha</DestinationBlend>
+            </BlendState>
+            <RasterizerState>
+                <FillMode>Solid</FillMode>
+                <CullMode>None</CullMode>
+            </RasterizerState>
+            <VertexShader>Shaders/ColoredTexture.vs</VertexShader>
+            <PixelShader>Shaders/ColoredTextureUnculledOutlined.ps</PixelShader>
+        </Pass>
+    </Passes>
+</Effect>

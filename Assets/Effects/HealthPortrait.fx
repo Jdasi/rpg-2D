@@ -1,0 +1,22 @@
+<Effect>
+    <Textures>
+        <Texture>Blood1</Texture>
+        <Texture>Blood2</Texture>
+        <Texture>Blood3</Texture>
+    </Textures>
+    <Passes>
+        <Pass>
+            <BlendState>
+                <Enabled>true</Enabled>
+                <SourceBlend>SourceAlpha</SourceBlend>
+                <DestinationBlend>InverseSourceAlpha</DestinationBlend>
+            </BlendState>
+            <RasterizerState>
+                <FillMode>Solid</FillMode>
+                <CullMode>None</CullMode>
+            </RasterizerState>
+            <VertexShader>Shaders/ColoredTexture.vs</VertexShader>
+            <PixelShader>Shaders/HealthPortrait.ps</PixelShader>
+        </Pass>
+    </Passes>
+</Effect>

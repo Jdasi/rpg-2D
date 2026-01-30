@@ -1,0 +1,19 @@
+<root type="dictionary">
+  <Texture type="string">Fx_Slash</Texture>
+  <SpriteX type="int32">192</SpriteX>
+  <SpriteY type="int32">192</SpriteY>
+  <FudgeX type="float">0</FudgeX>
+  <FudgeY type="float">0</FudgeY>
+  <Scale type="float">0.33</Scale>
+  <StartFrame type="int32">0</StartFrame>
+  <EndFrame type="int32">6</EndFrame>
+  <Rate type="float">0.02</Rate>
+  <Events type="array">
+	<item type="dictionary">
+	  <Name type="string">Sound</Name>
+	  <Frames type="string">0</Frames>
+	  <Param1 type="string">Slash.ogg</Param1>
+	  <Param2 type="float">0.18</Param2>
+	</item>
+  </Events>
+</root>

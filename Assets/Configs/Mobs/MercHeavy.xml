@@ -1,0 +1,15 @@
+<root type="dictionary">
+	<Name type="string">Mercenary Leader</Name>
+	<Bust type="string">Bust_MercDefender</Bust>
+	<Stats type="dictionary">
+	  <MaxHP type="int32">29</MaxHP>
+	  <Speed type="int32">3</Speed>
+	  <Size type="int32">0</Size>
+	  <CritChance type="int32">5</CritChance>
+	  <DodgeChance type="int32">0</DodgeChance>
+	  <BlockChance type="int32">20</BlockChance>
+	</Stats>
+	<BattlerConfig type="string">MercHeavy</BattlerConfig>
+	<BasicAttack type="string">Slash</BasicAttack>
+	<Archetype type="string">Defender</Archetype>
+</root>

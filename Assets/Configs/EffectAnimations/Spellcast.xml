@@ -1,0 +1,19 @@
+<root type="dictionary">
+  <Texture type="string">Fx_SpellCast</Texture>
+  <SpriteX type="int32">192</SpriteX>
+  <SpriteY type="int32">192</SpriteY>
+  <FudgeX type="float">2</FudgeX>
+  <FudgeY type="float">-4</FudgeY>
+  <Scale type="float">0.235</Scale>
+  <StartFrame type="int32">0</StartFrame>
+  <EndFrame type="int32">16</EndFrame>
+  <Rate type="float">0.06</Rate>
+  <Events type="array">
+	<item type="dictionary">
+	  <Name type="string">Sound</Name>
+	  <Frames type="string">0</Frames>
+	  <Param1 type="string">SpellCast.ogg</Param1>
+	  <Param2 type="float">0.4</Param2>
+	</item>
+  </Events>
+</root>

@@ -1,0 +1,13 @@
+<root type="dictionary">
+	<MoveSpeed type="float">140</MoveSpeed>
+	<DodgeSpeed type="float">10</DodgeSpeed>
+	<Animations type="array">
+		<item type="dictionary">
+		  <Id type="string">Idle</Id>
+		  <DownFrames type="string">0</DownFrames>
+		  <RightFrames type="string">0</RightFrames>
+		  <Rate type="float">0.7</Rate>
+		  <Loop type="boolean">true</Loop>
+		</item>
+	</Animations>
+</root>

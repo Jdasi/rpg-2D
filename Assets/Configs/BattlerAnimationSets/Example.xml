@@ -1,0 +1,118 @@
+<root type="dictionary">
+	<MoveSpeed type="float">70</MoveSpeed>
+	<DodgeSpeed type="float">9</DodgeSpeed>
+	<Animations type="array">
+		<item type="dictionary">
+		  <Id type="string">Idle</Id>
+		  <DownFrames type="string">0..1</DownFrames>
+		  <RightFrames type="string">14..15</RightFrames>
+		  <Rate type="float">0.7</Rate>
+		  <Loop type="boolean">true</Loop>
+		</item>
+		<item type="dictionary">
+		  <Id type="string">Move</Id>
+		  <DownFrames type="string">2..4,3</DownFrames>
+		  <RightFrames type="string">16..18,17</RightFrames>
+		  <Rate type="float">0.12</Rate>
+		  <Loop type="boolean">true</Loop>
+		  <Events type="array">
+			<item type="dictionary">
+			  <Name type="string">Step</Name>
+			  <Frames type="string">3,17</Frames>
+			</item>
+		  </Events>
+		</item>
+		<item type="dictionary">
+		  <Id type="string">Attack</Id>
+		  <DownFrames type="string">5..9</DownFrames>
+		  <RightFrames type="string">19..23</RightFrames>
+		  <Rate type="float">0.07</Rate>
+		  <Events type="array">
+			<item type="dictionary">
+			  <Name type="string">Target</Name>
+			  <Frames type="string">5,19</Frames>
+			</item>
+			<item type="dictionary">
+			  <Name type="string">Hit</Name>
+			  <Frames type="string">6,20</Frames>
+			</item>
+			<item type="dictionary">
+			  <Name type="string">Sound</Name>
+			  <Frames type="string">5,19</Frames>
+			  <Param1 type="string">slash.ogg</Param1>
+			  <Param2 type="float">0.18</Param2>
+			</item>
+		  </Events>
+		</item>
+		<item type="dictionary">
+		  <Id type="string">Flinch</Id>
+		  <DownFrames type="string">10</DownFrames>
+		  <RightFrames type="string">24</RightFrames>
+		  <Rate type="float">0.3</Rate>
+		</item>
+		<item type="dictionary">
+		  <Id type="string">Death</Id>
+		  <DownFrames type="string">10..13</DownFrames>
+		  <RightFrames type="string">24..27</RightFrames>
+		  <Rate type="float">0.07</Rate>
+		</item>
+		<item type="dictionary">
+		  <Id type="string">Dead</Id>
+		  <DownFrames type="string">13</DownFrames>
+		  <RightFrames type="string">27</RightFrames>
+		</item>
+		<item type="dictionary">
+		  <Id type="string">Block</Id>
+		  <DownFrames type="string">28..30</DownFrames>
+		  <RightFrames type="string">31..33</RightFrames>
+		  <Rate type="float">0.05</Rate>
+		  <Events type="array">
+			<item type="dictionary">
+			  <Name type="string">Hold</Name>
+			  <Frames type="string">30,33</Frames>
+			  <Param1 type="float">0.21</Param1>
+			</item>
+		  </Events>
+		</item>
+		<item type="dictionary">
+		  <Id type="string">Dodge</Id>
+		  <DownFrames type="string">34..35</DownFrames>
+		  <RightFrames type="string">36..37</RightFrames>
+		  <Rate type="float">0.16</Rate>
+		  <Events type="array">
+			<item type="dictionary">
+			  <Name type="string">Step</Name>
+			  <Frames type="string">35,37</Frames>
+			</item>
+			<item type="dictionary">
+			  <Name type="string">Hold</Name>
+			  <Frames type="string">34,36</Frames>
+			  <Param1 type="float">0.11</Param1>
+			</item>
+		  </Events>
+		</item>
+		<item type="dictionary">
+		  <Id type="string">Spell</Id>
+		  <DownFrames type="string">38..48</DownFrames>
+		  <RightFrames type="string">49..59</RightFrames>
+		  <Rate type="float">0.07</Rate>
+		  <Events type="array">
+			<item type="dictionary">
+			  <Name type="string">Target</Name>
+			  <Frames type="string">43,54</Frames>
+			</item>
+			<item type="dictionary">
+			  <Name type="string">Rewind</Name>
+			  <Frames type="string">40,51</Frames>
+			  <Param1 type="int32">2</Param1>
+			  <Param2 type="int32">4</Param2>
+			</item>
+			<item type="dictionary">
+			  <Name type="string">Hold</Name>
+			  <Frames type="string">46,57</Frames>
+			  <Param1 type="float">0.15</Param1>
+			</item>
+		  </Events>
+		</item>
+	</Animations>
+</root>

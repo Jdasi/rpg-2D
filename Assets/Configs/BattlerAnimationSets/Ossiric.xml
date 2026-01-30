@@ -1,0 +1,62 @@
+<root type="dictionary">
+	<MoveSpeed type="float">140</MoveSpeed>
+	<DodgeSpeed type="float">10</DodgeSpeed>
+	<Animations type="array">
+		<item type="dictionary">
+		  <Id type="string">Idle</Id>
+		  <DownFrames type="string">0..1</DownFrames>
+		  <RightFrames type="string">10..11</RightFrames>
+		  <Rate type="float">0.7</Rate>
+		  <Loop type="boolean">true</Loop>
+		</item>
+		<item type="dictionary">
+		  <Id type="string">Move</Id>
+		  <DownFrames type="string">2..5</DownFrames>
+		  <RightFrames type="string">12..15</RightFrames>
+		  <Rate type="float">0.15</Rate>
+		  <Loop type="boolean">true</Loop>
+		  <Events type="array">
+			<item type="dictionary">
+			  <Name type="string">Step</Name>
+			  <Frames type="string">3,5,13,15</Frames>
+			</item>
+		  </Events>
+		</item>
+		<item type="dictionary">
+		  <Id type="string">Attack</Id>
+		  <DownFrames type="string">6..7</DownFrames>
+		  <RightFrames type="string">16..17</RightFrames>
+		  <Rate type="float">0.25</Rate>
+		  <Loop type="boolean">true</Loop>
+		  <Events type="array">
+			<item type="dictionary">
+			  <Name type="string">Sound</Name>
+			  <Frames type="string">6,16</Frames>
+			  <Param1 type="string">Bash1.ogg</Param1>
+			  <Param2 type="float">0.18</Param2>
+			</item>
+			<item type="dictionary">
+			  <Name type="string">Hit</Name>
+			  <Frames type="string">6,16</Frames>
+			</item>
+		  </Events>
+		</item>
+		<item type="dictionary">
+		  <Id type="string">Death</Id>
+		  <DownFrames type="string">8</DownFrames>
+		  <RightFrames type="string">18</RightFrames>
+		  <Rate type="float">0.5</Rate>
+		</item>
+		<item type="dictionary">
+		  <Id type="string">Dead</Id>
+		  <DownFrames type="string">8</DownFrames>
+		  <RightFrames type="string">18</RightFrames>
+		</item>
+		<item type="dictionary">
+		  <Id type="string">Block</Id>
+		  <DownFrames type="string">9</DownFrames>
+		  <RightFrames type="string">19</RightFrames>
+		  <Rate type="float">0.4</Rate>
+		</item>
+	</Animations>
+</root>

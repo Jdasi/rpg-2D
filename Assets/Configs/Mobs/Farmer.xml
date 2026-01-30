@@ -1,0 +1,15 @@
+<root type="dictionary">
+	<Name type="string">Farmer</Name>
+	<Bust type="string">Bust_Farmer</Bust>
+	<Stats type="dictionary">
+	  <MaxHP type="int32">12</MaxHP>
+	  <Speed type="int32">4</Speed>
+	  <Size type="int32">0</Size>
+	  <CritChance type="int32">8</CritChance>
+	  <DodgeChance type="int32">0</DodgeChance>
+	  <BlockChance type="int32">0</BlockChance>
+	</Stats>
+	<BattlerConfig type="string">Farmer</BattlerConfig>
+	<BasicAttack type="string">Strike</BasicAttack>
+	<Archetype type="string">Striker</Archetype>
+</root>

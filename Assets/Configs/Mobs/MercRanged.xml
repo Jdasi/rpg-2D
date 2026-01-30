@@ -1,0 +1,14 @@
+<root type="dictionary">
+	<Name type="string">Mercenary Archer</Name>
+	<Stats type="dictionary">
+	  <MaxHP type="int32">17</MaxHP>
+	  <Speed type="int32">4</Speed>
+	  <Size type="int32">0</Size>
+	  <CritChance type="int32">5</CritChance>
+	  <DodgeChance type="int32">15</DodgeChance>
+	  <BlockChance type="int32">0</BlockChance>
+	</Stats>
+	<BattlerConfig type="string">MercRanged</BattlerConfig>
+	<BasicAttack type="string">ShootBow</BasicAttack>
+	<Archetype type="string">Ranger</Archetype>
+</root>

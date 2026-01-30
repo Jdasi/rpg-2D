@@ -1,0 +1,55 @@
+<root type="dictionary">
+  <SizeX type="int32">11</SizeX>
+  <SizeY type="int32">9</SizeY>
+  <Script type="string">s0</Script>
+  <VisualConfig type="dictionary">
+	<Material type="string">Scenario_0</Material>
+	<Scale type="float">0.46</Scale>
+	<FudgeX type="float">80</FudgeX>
+	<FudgeY type="float">55</FudgeY>
+	<PanLimitX type="float">175</PanLimitX>
+	<PanLimitY type="float">135</PanLimitY>
+  </VisualConfig>
+  <PartySpawns type="array">
+	<item type="dictionary">
+		<CoordX type="int32">3</CoordX>
+		<CoordY type="int32">4</CoordY>
+		<Facing type="string">Right</Facing>
+	</item>
+	<item type="dictionary">
+		<CoordX type="int32">3</CoordX>
+		<CoordY type="int32">3</CoordY>
+		<Facing type="string">Right</Facing>
+	</item>
+  </PartySpawns>
+  <MobSpawns type="array">
+	<item type="dictionary">
+		<MobId type="string">MercLight</MobId>
+		<Side type="string">Enemy</Side>
+		<CoordX type="int32">5</CoordX>
+		<CoordY type="int32">7</CoordY>
+		<Facing type="string">Right</Facing>
+	</item>
+	<item type="dictionary">
+		<MobId type="string">MercHeavy</MobId>
+		<Side type="string">Enemy</Side>
+		<CoordX type="int32">7</CoordX>
+		<CoordY type="int32">1</CoordY>
+		<Facing type="string">Left</Facing>
+	</item>
+	<item type="dictionary">
+		<MobId type="string">MercRanged</MobId>
+		<Side type="string">Enemy</Side>
+		<CoordX type="int32">9</CoordX>
+		<CoordY type="int32">4</CoordY>
+		<Facing type="string">Left</Facing>
+	</item>
+	<item type="dictionary">
+		<MobId type="string">Farmer</MobId>
+		<Side type="string">Ally</Side>
+		<CoordX type="int32">6</CoordX>
+		<CoordY type="int32">7</CoordY>
+		<Facing type="string">Left</Facing>
+	</item>
+  </MobSpawns>
+</root>

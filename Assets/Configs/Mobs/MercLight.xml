@@ -1,0 +1,15 @@
+<root type="dictionary">
+	<Name type="string">Mercenary Goon</Name>
+	<Bust type="string">Bust_MercStriker</Bust>
+	<Stats type="dictionary">
+	  <MaxHP type="int32">23</MaxHP>
+	  <Speed type="int32">4</Speed>
+	  <Size type="int32">0</Size>
+	  <CritChance type="int32">8</CritChance>
+	  <DodgeChance type="int32">8</DodgeChance>
+	  <BlockChance type="int32">8</BlockChance>
+	</Stats>
+	<BattlerConfig type="string">MercLight</BattlerConfig>
+	<BasicAttack type="string">Strike</BasicAttack>
+	<Archetype type="string">Striker</Archetype>
+</root>

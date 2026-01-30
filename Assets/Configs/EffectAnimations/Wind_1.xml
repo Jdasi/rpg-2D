@@ -1,0 +1,11 @@
+<root type="dictionary">
+  <Texture type="string">Fx_Wind_1</Texture>
+  <SpriteX type="int32">256</SpriteX>
+  <SpriteY type="int32">256</SpriteY>
+  <FudgeX type="float">0</FudgeX>
+  <FudgeY type="float">0</FudgeY>
+  <Scale type="float">1</Scale>
+  <StartFrame type="int32">0</StartFrame>
+  <EndFrame type="int32">14</EndFrame>
+  <Rate type="float">0.09</Rate>
+</root>

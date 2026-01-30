@@ -1,0 +1,10 @@
+<root type="dictionary">
+	<Texture type="string">Battler_0b</Texture>
+	<SpriteX type="int32">64</SpriteX>
+	<SpriteY type="int32">64</SpriteY>
+	<FudgeX type="float">0</FudgeX>
+	<FudgeY type="float">16</FudgeY>
+	<HealthFudgeX type="float">0</HealthFudgeX>
+	<HealthFudgeY type="float">32</HealthFudgeY>
+	<AnimationSet type="string">Default</AnimationSet>
+</root>

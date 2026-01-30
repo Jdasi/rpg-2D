@@ -1,0 +1,5 @@
+#-StartupApplicationState=Game
+#-StartupGameState=Combat
+#-StartupActors=Ossiric,Theren
+#-CombatScenario=Scenario_0
+#-AllSkills

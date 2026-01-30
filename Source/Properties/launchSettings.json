@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Debug Game": {
+      "commandName": "Executable",
+      "executablePath": "C:\\Program Files\\AleyaEngineSDK\\AleyaRuntime.exe",
+      "commandLineArgs": "--game D:\\Joe\\Portfolio\\[] WIP\\Mark of Aegis\\Aleya MoA\\Project\\Source\\$(OutputPath)\\$(AssemblyName).dll --project D:\\Joe\\Portfolio\\[] WIP\\Mark of Aegis\\Aleya MoA\\Project",
+      "nativeDebugging": true
+    }
+  }
+}

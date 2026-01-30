@@ -1,0 +1,29 @@
+<root type="dictionary">
+	<Name type="string">Theren</Name>
+	<Portrait type="string">PF_C_Theren</Portrait>
+	<Bust type="string">Bust_Theren</Bust>
+	<Stats type="dictionary">
+	  <MaxHP type="int32">26</MaxHP>
+	  <Speed type="int32">4</Speed>
+	  <Size type="int32">0</Size>
+	  <CritChance type="int32">10</CritChance>
+	  <DodgeChance type="int32">12</DodgeChance>
+	  <BlockChance type="int32">10</BlockChance>
+	</Stats>
+	<BattlerConfig type="string">Theren</BattlerConfig>
+	<BasicAttack type="string">Stab</BasicAttack>
+	<Skills type="array">
+	  <item type="dictionary">
+	    <Level type="int32">1</Level>
+        <Name type="string">TherenBow</Name>
+	  </item>
+	  <item type="dictionary">
+	    <Level type="int32">1</Level>
+        <Name type="string">HealingSurge</Name>
+	  </item>
+	  <item type="dictionary">
+	    <Level type="int32">1</Level>
+        <Name type="string">MagicBurstArrow</Name>
+	  </item>
+	</Skills>
+</root>

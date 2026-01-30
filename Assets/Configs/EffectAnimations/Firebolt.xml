@@ -1,0 +1,23 @@
+<root type="dictionary">
+  <Texture type="string">Fx_Fire</Texture>
+  <SpriteX type="int32">192</SpriteX>
+  <SpriteY type="int32">192</SpriteY>
+  <FudgeX type="float">0</FudgeX>
+  <FudgeY type="float">0</FudgeY>
+  <Scale type="float">0.35</Scale>
+  <StartFrame type="int32">0</StartFrame>
+  <EndFrame type="int32">8</EndFrame>
+  <Rate type="float">0.02</Rate>
+  <Events type="array">
+	<item type="dictionary">
+	  <Name type="string">Sound</Name>
+	  <Frames type="string">0</Frames>
+	  <Param1 type="string">FireImpact.ogg</Param1>
+	  <Param2 type="float">0.25</Param2>
+	</item>
+	<item type="dictionary">
+	  <Name type="string">Hit</Name>
+	  <Frames type="string">5</Frames>
+	</item>
+  </Events>
+</root>

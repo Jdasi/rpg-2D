@@ -1,0 +1,80 @@
+<root type="dictionary">
+	<MoveSpeed type="float">140</MoveSpeed>
+	<DodgeSpeed type="float">10</DodgeSpeed>
+	<Animations type="array">
+		<item type="dictionary">
+		  <Id type="string">Idle</Id>
+		  <DownFrames type="string">0..1</DownFrames>
+		  <RightFrames type="string">12..13</RightFrames>
+		  <Rate type="float">0.7</Rate>
+		  <Loop type="boolean">true</Loop>
+		</item>
+		<item type="dictionary">
+		  <Id type="string">Move</Id>
+		  <DownFrames type="string">2..5</DownFrames>
+		  <RightFrames type="string">14..17</RightFrames>
+		  <Rate type="float">0.15</Rate>
+		  <Loop type="boolean">true</Loop>
+		  <Events type="array">
+			<item type="dictionary">
+			  <Name type="string">Step</Name>
+			  <Frames type="string">3,5,15,17</Frames>
+			</item>
+		  </Events>
+		</item>
+		<item type="dictionary">
+		  <Id type="string">Attack</Id>
+		  <DownFrames type="string">6..7</DownFrames>
+		  <RightFrames type="string">18..19</RightFrames>
+		  <Rate type="float">0.25</Rate>
+		  <Loop type="boolean">true</Loop>
+		  <Events type="array">
+			<item type="dictionary">
+			  <Name type="string">Sound</Name>
+			  <Frames type="string">6,18</Frames>
+			  <Param1 type="string">Slash1.ogg</Param1>
+			  <Param2 type="float">0.18</Param2>
+			</item>
+			<item type="dictionary">
+			  <Name type="string">Hit</Name>
+			  <Frames type="string">6,18</Frames>
+			</item>
+		  </Events>
+		</item>
+		<item type="dictionary">
+		  <Id type="string">Death</Id>
+		  <DownFrames type="string">8</DownFrames>
+		  <RightFrames type="string">20</RightFrames>
+		  <Rate type="float">0.5</Rate>
+		</item>
+		<item type="dictionary">
+		  <Id type="string">Dead</Id>
+		  <DownFrames type="string">8</DownFrames>
+		  <RightFrames type="string">18</RightFrames>
+		</item>
+		<item type="dictionary">
+		  <Id type="string">Block</Id>
+		  <DownFrames type="string">9</DownFrames>
+		  <RightFrames type="string">21</RightFrames>
+		  <Rate type="float">0.4</Rate>
+		</item>
+		<item type="dictionary">
+		  <Id type="string">Special1</Id>
+		  <DownFrames type="string">10..11</DownFrames>
+		  <RightFrames type="string">22..23</RightFrames>
+		  <Rate type="float">0.5</Rate>
+		  <Events type="array">
+			<item type="dictionary">
+			  <Name type="string">Sound</Name>
+			  <Frames type="string">11,23</Frames>
+			  <Param1 type="string">Bow1.ogg</Param1>
+			  <Param2 type="float">0.18</Param2>
+			</item>
+			<item type="dictionary">
+			  <Name type="string">Hit</Name>
+			  <Frames type="string">11,23</Frames>
+			</item>
+		  </Events>
+		</item>
+	</Animations>
+</root>
