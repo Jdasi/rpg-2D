@@ -4,8 +4,6 @@ _Note: This repository is an example of programming and design ability only, and
 
 A turn-based RPG prototype made in a custom C# game engine. The prototype contains a fully playable combat scenario with beginning and ending cutscenes, multiple characters each with their own skills, and basic enemy AI. Character battler sprites and UI were hand-made, and some character portraits and background elements were made with the assistance of generative AI.
 
-The project requires the custom engine SDK which is not included in this repro, so the project cannot be run out of the box.
-
 # Features
 
 - Custom UI system built from the ground up for a custom engine
